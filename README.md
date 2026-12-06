@@ -2,6 +2,49 @@
 
 A professional, production-quality Streamlit dashboard for heart disease risk assessment and prediction using machine learning. Built for presentation at medical and data science conferences.
 
+## Overview, screenshots and guide
+
+*Python · Streamlit · scikit-learn · Plotly*
+
+An interactive dashboard that explores a heart-disease patient dataset, trains two models and estimates a new patient's risk from their details.
+
+![Heart dashboard overview](docs/screenshots/heart-overview.jpg)  
+Overview tab, with the filters on the left.
+
+![Exploratory analysis](docs/screenshots/heart-explore.jpg)  
+Exploratory analysis: charts of how each measurement relates to disease.
+
+![Model and metrics](docs/screenshots/heart-model.jpg)  
+Model and metrics: accuracy 85.2%, recall 91.7%, AUC 0.899, with confusion matrix and ROC curve.
+
+![Interactive prediction](docs/screenshots/heart-predict.jpg)  
+Interactive prediction: enter a patient's details and press Generate Prediction.
+
+### What it does
+
+- Filters the data by age, sex, chest-pain type, heart rate, cholesterol and blood pressure.
+- Draws distributions, correlations, a funnel of risk stages and feature importance.
+- Trains Logistic Regression and Random Forest and reports accuracy, precision, recall, specificity, F1 and AUC.
+- Scores a single patient and groups the risk as Low, Moderate or High.
+
+### How to use it
+
+1. Open the site (the first load takes about a minute).
+2. Narrow the data with the left-hand filters, then press Apply Filters.
+3. Browse the Overview and Exploratory tabs.
+4. Pick a model, then read Model & Metrics.
+5. In Interactive Prediction, fill in the patient and press Generate Prediction.
+
+### Why it helps
+
+- A clear teaching and presentation piece for how a medical model is built and judged.
+- The recall figure matters most here: it is the share of sick patients the model catches.
+- Needs no install for a viewer.
+
+> **Note.** A learning and presentation tool, not medical advice. The metrics come from a small test group of 54 patients, so treat them as indicative.
+
+**Live site:** https://zedanparol.github.io/Heart-Disease-Predictions/
+
 ## 🎯 Overview
 
 This dashboard provides an interactive platform for:
