@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heart Disease Prediction Dashboard</title>
+<meta name="description" content="Educational Streamlit dashboard. Not for medical use.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.11.0/build/stlite.css">
+<style>
+  .boot { max-width: 34rem; margin: 22vh auto; padding: 0 1.5rem; text-align: center;
+          font: 16px/1.6 system-ui, sans-serif; color: #475569; }
+  .boot h1 { color: #0f172a; font-size: 1.5rem; }
+</style>
+</head>
+<body>
+<div id="root"><div class="boot"><h1>Heart Disease Prediction Dashboard</h1>
+<p>Starting the app in your browser. The first visit can take up to a minute while Python loads.</p></div></div>
+<script type="module">
+import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.11.0/build/stlite.js";
+mount({
+  "entrypoint": "app.py",
+  "files": {
+    "app.py": {
+      "url": "https://raw.githubusercontent.com/zedanparol/Heart-Disease-Predictions/main/app.py"
+    },
+    "utils/__init__.py": {
+      "url": "https://raw.githubusercontent.com/zedanparol/Heart-Disease-Predictions/main/utils/__init__.py"
+    },
+    "utils/data_loader.py": {
+      "url": "https://raw.githubusercontent.com/zedanparol/Heart-Disease-Predictions/main/utils/data_loader.py"
+    },
+    "utils/model.py": {
+      "url": "https://raw.githubusercontent.com/zedanparol/Heart-Disease-Predictions/main/utils/model.py"
+    },
+    "utils/visuals.py": {
+      "url": "https://raw.githubusercontent.com/zedanparol/Heart-Disease-Predictions/main/utils/visuals.py"
+    },
+    "heart_disease.csv": {
+      "url": "https://raw.githubusercontent.com/zedanparol/Heart-Disease-Predictions/main/Heart_Disease_Prediction%20(1).csv"
+    }
+  },
+  "requirements": [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "plotly",
+    "matplotlib"
+  ],
+  "streamlitConfig": {
+    "theme.base": "light",
+    "theme.primaryColor": "#3b82f6",
+    "theme.backgroundColor": "#f5f7fa",
+    "theme.secondaryBackgroundColor": "#e0e7ff",
+    "theme.textColor": "#1e3a8a",
+    "client.toolbarMode": "viewer"
+  }
+}, document.getElementById("root"));
+</script>
+</body>
+</html>
