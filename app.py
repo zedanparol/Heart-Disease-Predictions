@@ -833,10 +833,7 @@ footer_html = """
         Developed using Streamlit, Scikit-learn, and Plotly
     </p>
     <p style="margin: 0.5rem 0; font-size: 0.85rem;">
-        © 2024 Medical Data Science Team | For Educational & Research Purposes
-    </p>
-    <p style="margin: 0.5rem 0; font-size: 0.8rem; color: #999;">
-        Contact: research@hospital.edu | Conference Presentation Ready ✅
+        For Educational & Research Purposes
     </p>
 </div>
 """
